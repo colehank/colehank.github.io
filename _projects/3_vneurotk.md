@@ -5,7 +5,7 @@
 generated: true
 layout: page
 title: "VneuroTK"
-description: "A Python toolkit for visual neuroscience."
+description: "A Python toolkit for visual neuroscience, providing unified neural-data containers, compact HDF5 storage (schema v2) with native overlapping-trial support, MNE and research workflow helpers (frommne, selecttrials, pickchannels, toepochs, topatterns, averagebys…"
 importance: 3
 github: https://github.com/colehank/VneuroTK
 redirect: https://github.com/colehank/VneuroTK
